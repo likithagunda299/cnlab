@@ -1,2 +1,53 @@
 Computer Networks Lab - Experiment 1
 Sample output (example only - your output depends on your PC and network)
+Date: 21-12-2026 10:00:00
+Computer: STUDENT-PC
+
+===== 1. ipconfig =====
+Windows IP Configuration
+
+Ethernet adapter Ethernet:
+   IPv4 Address. . . . . . . . . . . : 192.168.1.10
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . . . : 192.168.1.1
+
+===== 2. ipconfig /all =====
+Windows IP Configuration
+   Host Name . . . . . . . . . . . . . : STUDENT-PC
+   Physical Address. . . . . . . . . : 00-11-22-33-44-55
+   DHCP Enabled. . . . . . . . . . . : Yes
+   DNS Servers . . . . . . . . . . . : 8.8.8.8
+                                       8.8.4.4
+
+===== 3. ping 127.0.0.1 =====
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+===== 4. ping 192.168.1.1 =====
+Pinging 192.168.1.1 with 32 bytes of data:
+Reply from 192.168.1.1: bytes=32 time=2ms TTL=64
+
+===== 5. ping 8.8.8.8 =====
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=18ms TTL=117
+
+===== 6. nslookup google.com =====
+Server:  dns.google
+Address:  8.8.8.8
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  142.250.192.46
+
+===== 7. tracert google.com =====
+Tracing route to google.com [142.250.192.46] over a maximum of 30 hops:
+  1     2 ms     1 ms     1 ms  192.168.1.1
+  2    12 ms    11 ms    12 ms  10.20.0.1
+  3    18 ms    17 ms    18 ms  142.250.192.46
+Trace complete.
+
+===== 8. getmac =====
+Physical Address    Transport Name
+=================== ==========================================================
+00-11-22-33-44-55   \Device\Tcpip_{A1B2C3D4-0000-0000-0000-000000000000}
