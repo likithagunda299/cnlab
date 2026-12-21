@@ -11,15 +11,32 @@ GITHUB LINK: https://github.com/likithagunda299
 
 | Folder | Experiment | Main files |
 | --- | --- | --- |
-| `exp1` | Network commands on Windows | `run_network_checks.bat`, `network_checks.ps1` |
+| `exp1` | Network commands (ipconfig, ping, nslookup, traceroute) | `network_toolkit.py` (Python), `run_network_checks.bat`, `network_checks.ps1` |
 | `exp2` | DNS server and client (TCP, port 5003) | `dns_server.py`, `dns_client.py` |
 | `exp3` | UDP server and client (port 12345) | `udp_server.py`, `udp_client.py` |
 
 ## How to run
 
-### Exp 1 - network commands on Windows
+### Exp 1 - network commands
 
-Open Command Prompt in the `exp1` folder and run:
+Python program in the `exp1` folder (works on any computer, Python 3 only):
+
+```
+python network_toolkit.py
+```
+
+The program does the checks in code and prints real results:
+
+- Local network configuration: host name, local IP address and MAC address.
+- Reachability test: TCP connect test to `127.0.0.1` and `8.8.8.8` on port 53,
+  with round-trip time for each reply.
+- Name resolution: all IPv4 addresses for `google.com` and `wikipedia.org`,
+  and a clear error for a bad domain name.
+- Route to `google.com`: runs the system `traceroute` command if it is
+  installed. If not, the program says that traceroute is skipped.
+
+Windows batch file (extra option). Open Command Prompt in the `exp1` folder
+and run:
 
 ```
 run_network_checks.bat
@@ -28,7 +45,7 @@ run_network_checks.bat
 The script runs `ipconfig`, `ipconfig /all`, `ping`, `nslookup`, `tracert` and
 `getmac`. It saves all output to `network_report.txt`.
 
-PowerShell version (optional):
+PowerShell version (extra option):
 
 ```
 powershell -ExecutionPolicy Bypass -File network_checks.ps1
@@ -74,4 +91,4 @@ Enter message (exit to quit): exit
 
 Type `Ctrl+C` in the server terminal to stop it.
 
-Python 3 is needed for Exp 2 and Exp 3. No extra packages are needed.
+Python 3 is needed for all three experiments. No extra packages are needed.
