@@ -1,0 +1,23 @@
+Real run of Experiment 4 on a Linux machine (Python 3.12).
+Terminal 1: python tcp_file_server.py
+Terminal 2: python tcp_file_client.py
+
+Server (Terminal 1)
+-------------------
+TCP File Server is running on 0.0.0.0:5003...
+Waiting for client connection...
+Connected to: ('127.0.0.1', 27964)
+Received sample.txt (103 bytes)
+
+Client (Terminal 2)
+-------------------
+Enter the full path of the file to send: /tmp/exp4test/sample.txt
+Connected to server 127.0.0.1:5003
+Server: File received successfully
+File transfer completed.
+
+Check after the transfer
+------------------------
+$ sha256sum sample.txt received_files/sample.txt
+970e517e5c2c83a40fbf742d24871c57f4ecb231be1a5b18008f0b3312e4fb84  sample.txt
+970e517e5c2c83a40fbf742d24871c57f4ecb231be1a5b18008f0b3312e4fb84  received_files/sample.txt

@@ -14,6 +14,7 @@ GITHUB LINK: https://github.com/likithagunda299
 | `exp1` | Network commands (ipconfig, ping, nslookup, traceroute) | `network_toolkit.py` (Python), `run_network_checks.bat`, `network_checks.ps1` |
 | `exp2` | DNS server and client (TCP, port 5003) | `dns_server.py`, `dns_client.py` |
 | `exp3` | UDP server and client (port 12345) | `udp_server.py`, `udp_client.py` |
+| `exp4` | TCP file transfer (port 5003) | `tcp_file_server.py`, `tcp_file_client.py` |
 
 ## How to run
 
