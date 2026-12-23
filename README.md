@@ -15,6 +15,7 @@ GITHUB LINK: https://github.com/likithagunda299
 | `exp2` | DNS server and client (TCP, port 5003) | `dns_server.py`, `dns_client.py` |
 | `exp3` | UDP server and client (port 12345) | `udp_server.py`, `udp_client.py` |
 | `exp4` | TCP file transfer (port 5003) | `tcp_file_server.py`, `tcp_file_client.py` |
+| `exp5` | TCP echo and chat (port 12398) | `echo_server.py`, `echo_client.py`, `chat_server.py`, `chat_client.py` |
 
 ## How to run
 
