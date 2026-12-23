@@ -38,7 +38,7 @@ def main():
             client_socket.sendall(message.encode("utf-8"))
             reply = client_socket.recv(BUFFER_SIZE)
             if not reply:
-                print("Server closed the connection")
+                print("Server closed the connection.")
                 break
             print("Echo from Server:", reply.decode("utf-8", errors="replace"))
 

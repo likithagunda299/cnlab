@@ -33,7 +33,7 @@ def main():
             while True:
                 data = client_socket.recv(BUFFER_SIZE)
                 if not data:
-                    print("Client closed the connection")
+                    print("Client closed the connection.")
                     break
                 message = data.decode("utf-8", errors="replace")
                 print("Client:", message)
