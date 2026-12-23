@@ -1,0 +1,60 @@
+Real run of Experiment 5 on a Linux machine (Python 3.12).
+Both programs of each pair run in their own terminal window.
+
+Echo server and echo client
+===========================
+Terminal 1: python echo_server.py
+Terminal 2: python echo_client.py
+
+Echo server (Terminal 1)
+------------------------
+Likitha Gunda - 25MVCSDR0116
+Echo Server is running on 127.0.0.1:12398...
+Waiting for client connection...
+Connected to: ('127.0.0.1', 52123)
+Client: Hello Likitha
+Client: Computer Networks Lab
+Client: exit
+Echo server stopped.
+
+Echo client (Terminal 2)
+------------------------
+Likitha Gunda - 25MVCSDR0116
+Connected to echo server 127.0.0.1:12398
+Enter message: Hello Likitha
+Echo from Server: Hello Likitha
+Enter message: Computer Networks Lab
+Echo from Server: Computer Networks Lab
+Enter message: exit
+Echo from Server: exit
+Connection closed.
+
+Chat server and chat client
+===========================
+Terminal 1: python chat_server.py
+Terminal 2: python chat_client.py
+
+Chat server (Terminal 1)
+------------------------
+Likitha Gunda - 25MVCSDR0116
+Chat Server is running on 127.0.0.1:12398...
+Waiting for client connection...
+Connected to: ('127.0.0.1', 46538)
+Client: Hello Server
+Server: Hello Likitha, I am the chat server.
+Client: How are you?
+Server: I am fine. Thank you!
+Client: exit
+Chat server stopped.
+
+Chat client (Terminal 2)
+------------------------
+Likitha Gunda - 25MVCSDR0116
+Connected to chat server 127.0.0.1:12398
+Client: Hello Server
+Server: Hello Likitha, I am the chat server.
+Client: How are you?
+Server: I am fine. Thank you!
+Client: exit
+Chat closed.
+Connection closed.
