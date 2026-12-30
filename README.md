@@ -16,6 +16,7 @@ GITHUB LINK: https://github.com/likithagunda299
 | `exp3` | UDP server and client (port 12345) | `udp_server.py`, `udp_client.py` |
 | `exp4` | TCP file transfer (port 5003) | `tcp_file_server.py`, `tcp_file_client.py` |
 | `exp5` | TCP echo and chat (port 12398) | `echo_server.py`, `echo_client.py`, `chat_server.py`, `chat_client.py` |
+| `exp6` | Distance Vector (Bellman-Ford) and Link State (Dijkstra) routing | `Bellman.py`, `dijkstra.py` |
 
 ## How to run
 
@@ -93,4 +94,18 @@ Enter message (exit to quit): exit
 
 Type `Ctrl+C` in the server terminal to stop it.
 
-Python 3 is needed for all three experiments. No extra packages are needed.
+### Exp 6 - Distance Vector and Link State routing
+
+Open one terminal in the `exp6` folder.
+
+```
+python Bellman.py
+Enter source node (A-G): A
+
+python dijkstra.py
+Enter source node (A-G): A
+```
+
+See `exp6/README.md` for the sample output.
+
+Python 3 is needed for all experiments. No extra packages are needed.
